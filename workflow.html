@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>業務フロービュー</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ブラウザ自体の横スクロールは禁止 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background: #f5f5f5;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    }
+
+    /* 上に固定するヘッダー（画像） */
+    .fixed-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #ffffff;
+      z-index: 100;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .fixed-header img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Canva 本体を表示する領域 */
+    .flow-wrapper {
+      margin-top: 100px;  /* ← header.png の高さに応じて調整 */
+    }
+
+    iframe {
+      width: 100%;
+      height: calc(100vh - 100px); /* ← ここも上と同じ数字に */
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 固定ヘッダー行（画像） -->
+  <div class="fixed-header">
+    <img src="header.png" alt="部署レーン">
+  </div>
+
+  <!-- 下に Canva のフロー（ページごと表示） -->
+  <div class="flow-wrapper">
+    <iframe
+      loading="lazy"
+      src="https://www.canva.com/design/DAG4d0xfRsQ/2ZK1rWv1iY4NXBClv4QjGA/view?embed"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+</html>
